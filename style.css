@@ -53,3 +53,9 @@ dl dt { font-weight: 650; margin-top: 0.8rem; }
 dl dd { margin: 0.15rem 0 0 0; color: var(--text); }
 footer.site { border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; padding: 1.2rem 1.25rem 2rem; text-align: center; }
 footer.site a { color: var(--muted); }
+.engines { display: grid; gap: 0.9rem; }
+.engines section { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 0.2rem 1.2rem 0.6rem; }
+.engines section:nth-child(5n+2) h3 { color: var(--teal); }
+.engines section:nth-child(5n+3) h3 { color: var(--violet); }
+.engines section:nth-child(5n+4) h3 { color: var(--rose); }
+.engines h3 { margin-top: 1rem; }
