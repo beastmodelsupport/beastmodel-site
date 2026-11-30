@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guide · Beast ModeL</title>
+  <meta name="description" content="How to use Beast ModeL: reels, pads, sequencers, synth, scenes, live reels, sync and export.">
+  <link rel="icon" href="favicon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site">
+    <a class="brand" href="index.html"><img src="icon.png" alt="">Beast ModeL</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="guide.html" aria-current="page">Guide</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Guide</h1>
+    <p class="lede muted">Beast ModeL turns any sound into a playable reel: cut it into splices, play the splices as clouds of grains or as drum hits, sequence them, add a synth, and arrange it all into scenes and a song.</p>
+
+    <nav class="toc" aria-label="Contents">
+      <ol>
+        <li><a href="#start">Start here: your first five minutes</a></li>
+        <li><a href="#screen">Finding your way around</a></li>
+        <li><a href="#sound-in">Getting sound in</a></li>
+        <li><a href="#reel">The Reel card and the splice editor</a></li>
+        <li><a href="#grains">Grains: the two engines</a></li>
+        <li><a href="#pads">Pads</a></li>
+        <li><a href="#sequencer">The step sequencer</a></li>
+        <li><a href="#synth">The synth</a></li>
+        <li><a href="#cartesian">The Cartesian sequencer</a></li>
+        <li><a href="#live">Live reels and sound on sound</a></li>
+        <li><a href="#compose">Compose</a></li>
+        <li><a href="#scenes">Scenes and song</a></li>
+        <li><a href="#lfos">LFOs and parameter locks</a></li>
+        <li><a href="#effects">Effects: echo, reverb, tape</a></li>
+        <li><a href="#projects">Projects, undo and export</a></li>
+        <li><a href="#sync">Sync with other apps and gear</a></li>
+        <li><a href="#recipes">Recipes</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="start">1. Start here: your first five minutes</h2>
+    <ol>
+      <li>Tap the <strong>waveform-plus</strong> button at the top right and choose <span class="ui">Starter reels</span> › <span class="ui">Lo-fi drums 76 BPM</span>. The reel loads and is cut into 8 splices.</li>
+      <li>Open the <span class="ui">Reel</span> card and tap <span class="ui">Edit…</span>. Turn on <span class="ui">Transients</span>, then tap <span class="ui">Slice</span> so every drum hit gets its own splice. Tap <span class="ui">Done</span>.</li>
+      <li>On the <span class="ui">Pads</span> card, tap the pads. Each pad plays its splice.</li>
+      <li>On the <span class="ui">Sequencer</span> card, tap steps to place hits for the selected pad, then press <strong>Play</strong> at the top.</li>
+      <li>Set the reel's <span class="ui">Plays</span> to <span class="ui">Always</span>, then turn the grain knobs (<span class="ui">Speed</span>, <span class="ui">Size</span>, <span class="ui">Density</span>) to hear the reel stretch and smear under the beat.</li>
+      <li>Tap the <span class="ui">Synth</span> chip, pick a preset such as <span class="ui">Acid bass</span>, and tap a few steps on <span class="ui">Synth · steps</span>.</li>
+    </ol>
+    <p class="note">Tap the name of any control with a dotted underline for a short explanation. Turn these tooltips on or off in the waveform-plus menu › <span class="ui">Tooltips</span>.</p>
+
+    <h2 id="screen">2. Finding your way around</h2>
+    <p>The app is one scrolling page of cards. Tap a card's title to fold it away.</p>
+    <h3>Top bar</h3>
+    <ul>
+      <li><strong>Project name</strong> (top left): opens Projects. The current reel's sound is named under it.</li>
+      <li><strong>Speaker</strong>: turns the audio on or off.</li>
+      <li><strong>Play / Stop</strong>: starts and stops everything.</li>
+      <li><strong>Red record button</strong>: while it's lit and playing, pads you tap are written into the pattern.</li>
+      <li><strong>Waveform-plus</strong>: the source menu (getting sound in, Projects, Tooltips).</li>
+    </ul>
+    <h3>Parts</h3>
+    <p>Under the top bar are the parts: up to four reels (<strong>A–D</strong>) and the <strong>Synth</strong>. Tap a part to edit it; the cards below change to match.</p>
+    <ul>
+      <li><span class="ui">M</span> mutes a part and <span class="ui">S</span> solos it. If anything is soloed, only soloed parts play.</li>
+      <li>Slide along the strip under M and S to set the part's level.</li>
+      <li><span class="ui">+ Add</span> adds a part: a new <span class="ui">Reel</span>, the built-in <span class="ui">Drum kit</span>, one of your <span class="ui">Saved kits</span>, or an <span class="ui">Analog kits</span> kit.</li>
+      <li>To remove a reel, long-press its name and choose <span class="ui">Remove reel</span>. Later reels move up a letter, and anything that pointed at the removed reel lets go of it.</li>
+      <li>The stacked arrows at the right are <strong>Undo</strong> and <strong>Redo</strong>.</li>
+    </ul>
+    <p>With a reel selected, the cards are: <span class="ui">Scenes &amp; Song</span>, <span class="ui">Reel</span>, <span class="ui">Compose</span>, the grain engine, <span class="ui">Pads</span>, <span class="ui">Sequencer</span>, the pad editor, <span class="ui">Effects</span> and <span class="ui">LFOs</span>. With the synth selected: <span class="ui">Synth · steps</span>, <span class="ui">Compose</span>, <span class="ui">Synth · arpeggio</span>, <span class="ui">Synth · sound</span>, <span class="ui">Effects</span> and <span class="ui">LFOs</span>.</p>
+
+    <h2 id="sound-in">3. Getting sound in</h2>
+    <p>Everything in the waveform-plus menu acts on the reel you're editing.</p>
+    <dl>
+      <dt>Load reel…</dt>
+      <dd>Opens the sample library. The first time, tap <span class="ui">Choose folder…</span> and pick any folder in Files (iCloud Drive, On My iPhone, a USB drive or a Mac share). After that you can browse, search and preview every file. A loaded reel is mixed to mono, levelled, trimmed to its first 2 minutes and cut into 8 splices. Supported: WAV, AIFF, CAF, MP3, M4A, FLAC.</dd>
+      <dt>Starter reels</dt>
+      <dd>Eight sounds to begin with: D minor pad, Singing bowl, Harmonium reel, Bach prelude in C, Rain and thunder, Tape noise floors, Lo-fi drums 76 BPM and Found percussion.</dd>
+      <dt>Record from mic</dt>
+      <dd>Records up to 60 seconds and makes it the reel.</dd>
+      <dt>Add to end of reel… / Record onto end of reel</dt>
+      <dd>Joins a file or a new recording onto the end of the reel as a new splice, level-matched with short fades. A reel can grow to 4 minutes and 64 splices.</dd>
+      <dt>Generated pad</dt>
+      <dd>A soft pad the app makes itself.</dd>
+      <dt>Record the synth live / Record the whole mix live</dt>
+      <dd>Turns the reel into a loop that records as you play. See <a href="#live">Live reels</a>.</dd>
+    </dl>
+    <p class="note">Your projects and exports also appear in the Files app under <strong>On My iPhone › Beast ModeL</strong>, so you can back them up or copy them to a computer.</p>
+
+    <h2 id="reel">4. The Reel card and the splice editor</h2>
+    <h3>Reel card</h3>
+    <dl>
+      <dt>Plays</dt>
+      <dd><span class="ui">Always</span>: the reel sounds all the time, playing or not. <span class="ui">With transport</span>: Play starts it and Stop fades it out. <span class="ui">Sequencer</span>: silent except when its Grain pads are hit.</dd>
+      <dt>At the end</dt>
+      <dd><span class="ui">Loop</span> jumps back to the start of the splice; <span class="ui">Back and forth</span> bounces off each end.</dd>
+      <dt>Waveform</dt>
+      <dd>Numbered lines are splices. The shaded area is the splice playing and the white line is the play head. Tap a spot to play that splice. An amber dot marks a splice with its own knob settings.</dd>
+      <dt>Reel level</dt>
+      <dd>This reel's volume (the same as the fader on its part chip).</dd>
+      <dt>Filter 1 / Filter 2</dt>
+      <dd>Each can be <span class="ui">Ladder lowpass</span>, <span class="ui">Lowpass</span>, <span class="ui">Bandpass</span>, <span class="ui">Highpass</span>, <span class="ui">Smile (notch)</span> or <span class="ui">Ring mod</span>, with <span class="ui">Cutoff</span>, <span class="ui">Resonance</span> and <span class="ui">Radiate</span> (stereo spread). Ring mod has <span class="ui">Freq</span>, <span class="ui">Mix</span> and <span class="ui">Spread</span>. With both on, <span class="ui">1 → 2</span> runs them in series and <span class="ui">1 + 2</span> side by side. Filters affect the reel and its pads.</dd>
+      <dt>+ Splice, Split 8, Split 16, Clear</dt>
+      <dd>Add a splice at the play head, cut the reel into 8 or 16 even splices, or go back to one splice.</dd>
+      <dt>Reel BPM</dt>
+      <dd><span class="ui">Detect from the hits</span> finds the reel's tempo (then <span class="ui">Double</span>, <span class="ui">Halve</span> and <span class="ui">Nudge</span> fix it). <span class="ui">Song →</span> sets the song tempo to match the reel. <span class="ui">Stretch →</span> time-stretches the reel to the song tempo without changing pitch: choose <span class="ui">Beats</span> for drums or <span class="ui">Smooth</span> for pads and voices. <span class="ui">Undo</span> puts the previous audio back.</dd>
+    </dl>
+    <h3>Splice editor (<span class="ui">Edit…</span>)</h3>
+    <ul>
+      <li>Pinch or use <span class="ui">Zoom</span> − / + to zoom (up to ×256). Drag the overview strip to move around.</li>
+      <li>Tap the waveform to place the cursor; drag to scrub like tape.</li>
+      <li><span class="ui">Add splice</span> puts a marker at the cursor; drag a marker's tab to move it; <span class="ui">Delete</span> removes the selected marker.</li>
+      <li>Drag marker 1 to the right to cut everything before it (<span class="ui">Undo cut</span> brings it back).</li>
+      <li><span class="ui">Transients</span> shows detected hits; set <span class="ui">Sensitivity</span>, then <span class="ui">Slice</span> to put a splice on every hit.</li>
+      <li><span class="ui">Snap 0</span> keeps cuts on zero crossings so they don't click.</li>
+      <li><span class="ui">Fit to N beats</span> moves a splice's end so it's an exact number of beats at the song tempo.</li>
+      <li><span class="ui">Play splice</span> auditions the splice under the cursor, looped or once (set in the header).</li>
+    </ul>
+
+    <h2 id="grains">5. Grains: the two engines</h2>
+    <p>The grain card plays the reel as many small overlapping pieces. Choose an engine at the top. Drag a knob to turn it and double-tap to reset it.</p>
+    <h3>Concrète</h3>
+    <dl>
+      <dt>Speed</dt><dd>Tape speed and direction: centre stops, right plays forward (up to 4×), left plays in reverse. <span class="ui">1×</span> and <span class="ui">−1×</span> jump to normal forward or reverse.</dd>
+      <dt>Size</dt><dd>Grain length, from about 10 ms up to the whole splice.</dd>
+      <dt>Position</dt><dd>Where in the splice grains start.</dd>
+      <dt>Density</dt><dd>Gaps on the left, seamless in the middle, stacked grains on the right; near the top some grains jump by an octave, fifth or fourth.</dd>
+      <dt>Splice</dt><dd>Which splice plays.</dd>
+    </dl>
+    <p><span class="ui">Knobs edit</span>: <span class="ui">Reel</span> / <span class="ui">Splice N</span> lets one splice keep its own knob values; double-tap a knob in Splice mode to make it follow the reel again.</p>
+    <h3>Cloud</h3>
+    <dl>
+      <dt>Start, Wrap</dt><dd>The stretch of the splice grains are drawn from.</dd>
+      <dt>Scan</dt><dd>Moves through that stretch, forward or back; centre holds still.</dd>
+      <dt>Size, Rate</dt><dd>Grain length (20 ms to 4 s) and how often grains fire, from single grains up to a dense swarm.</dd>
+      <dt>Pitch</dt><dd>±24 semitones.</dd>
+      <dt>Shape</dt><dd>The grain envelope: Bell, Tukey, Triangle, Sinc, Decay, Ramp or Square.</dd>
+      <dt>Tone, Blur</dt><dd>A per-grain low/high-pass, and extra send into the reverb.</dd>
+    </dl>
+    <p>Toggles: <span class="ui">Rate × Size</span> counts grains per grain length; <span class="ui">Size × Pitch</span> makes higher grains shorter; <span class="ui">Sync</span> locks rates to the tempo.</p>
+    <h3>Both engines</h3>
+    <ul>
+      <li><span class="ui">Freeze</span> stops the play head; grains keep playing from that spot.</li>
+      <li><span class="ui">Sync</span> (Concrète) makes Size a note length so grains land on the beat.</li>
+      <li><span class="ui">Variation</span> folds out pitch, spray, pitch spray, reverse chance, stereo spread and slow drift (<span class="ui">Evolve</span>); Cloud adds size, tone and chance spray.</li>
+    </ul>
+
+    <h2 id="pads">6. Pads</h2>
+    <p>Each reel has 16 pads. Tap one to play it and select it for the pad editor and the sequencer.</p>
+    <ul>
+      <li><span class="ui">Tap</span>: <span class="ui">Play</span>, <span class="ui">Mute</span> or <span class="ui">Solo</span> decides what a tap does. <span class="ui">Unmute all</span> clears pad mutes.</li>
+      <li><span class="ui">Repeat</span> with <span class="ui">Rate</span> (1/8, 1/16, 1/16T, 1/32) retriggers a held pad on the beat. With record on, the repeats are written into the pattern.</li>
+      <li>Hold a hit pad for its sound sheet. Holding a Grain pad keeps the reel sounding while you hold.</li>
+      <li><span class="ui">Save kit</span> saves all 16 pads so you can load them in any project.</li>
+    </ul>
+    <h3>Two kinds of pad</h3>
+    <ul>
+      <li><strong>Grain</strong> pads move the reel's grains to their splice. <span class="ui">Length</span> (1 step to 4 bars) and <span class="ui">Fade</span> set how long the reel stays open after a hit, when the reel <span class="ui">Plays</span> on <span class="ui">Sequencer</span>.</li>
+      <li><strong>Hit</strong> pads play a sound as a one-shot, with <span class="ui">Volume</span>, <span class="ui">Pan</span>, <span class="ui">Decay</span> and <span class="ui">Choke</span> groups (A–D) so, for example, a closed hat cuts off an open one.</li>
+    </ul>
+    <p>Both have <span class="ui">Tune</span> (±24 semitones), <span class="ui">Echo</span> and <span class="ui">Reverb</span> sends. <span class="ui">Save hit</span> keeps a single pad's sound for use anywhere.</p>
+    <h3>Pad sounds</h3>
+    <ul>
+      <li>A splice of the reel (the default).</li>
+      <li>16 built-in drum sounds, or the whole built-in kit at once.</li>
+      <li>Three <span class="ui">Analog kits</span>: Boom, Punch and Crisp.</li>
+      <li>Any sample from your library, or a file (first 10 seconds).</li>
+      <li><span class="ui">Synthesize a sound…</span>: build a pad from a <span class="ui">String</span> (plucked or drum-skin), <span class="ui">Modal</span> (struck skins, bars, plates and bells) or <span class="ui">Analog</span> (drum-machine voices) model, starting from presets. <span class="ui">Strike</span> plays it and the dice varies it.</li>
+    </ul>
+
+    <h2 id="sequencer">7. The step sequencer</h2>
+    <p>The <span class="ui">Sequencer</span> card edits the selected pad's row. Patterns are 1, 2, 4, 8 or 16 bars of 16 steps, shared by every part; <span class="ui">Page</span> picks which bar you see.</p>
+    <ul>
+      <li>Tap a step to turn it on or off. In <span class="ui">32nd rolls</span> mode a tap adds a two-hit roll.</li>
+      <li>Hold a step to edit it: <span class="ui">Velocity</span> (with Soft, Mid and Full), <span class="ui">Chance</span> (5% to always), <span class="ui">Hits</span> (1–4 ratchets) and <span class="ui">Locks</span> (see <a href="#lfos">parameter locks</a>).</li>
+      <li><span class="ui">Euclid</span>: <span class="ui">Hits</span>, <span class="ui">Steps</span> and <span class="ui">Rot</span> spread hits evenly across the row.</li>
+      <li><span class="ui">Length</span> gives one pad its own loop length, so it drifts against the others.</li>
+      <li><span class="ui">Clear pad</span>, <span class="ui">Clear all</span> and <span class="ui">Randomize</span>.</li>
+      <li><span class="ui">Tempo</span> (40–200 BPM, fine-tune with − / +), <span class="ui">Swing</span> (50–75%), <span class="ui">Pad gate</span> and <span class="ui">Sync</span> sit at the bottom of the card.</li>
+    </ul>
+    <h3>Select</h3>
+    <p>Tap <span class="ui">Select</span>, then drag across steps (or use <span class="ui">Bar</span> / <span class="ui">All</span>, and <span class="ui">Pad</span> / <span class="ui">All pads</span>). Then:</p>
+    <ul>
+      <li><span class="ui">Copy</span>, <span class="ui">Cut</span>, <span class="ui">Paste</span> (keep pressing Paste to keep filling), <span class="ui">Clear</span>.</li>
+      <li><span class="ui">Earlier</span> / <span class="ui">Later</span> shift by one step.</li>
+      <li><span class="ui">Velocity</span>: randomise between two levels, around each hit, or set all.</li>
+      <li><span class="ui">Hits</span>: set ratchets on every selected step.</li>
+      <li><span class="ui">Mutate</span>: <span class="ui">Gently</span>, <span class="ui">More</span> or <span class="ui">Wild</span> random variations.</li>
+      <li><span class="ui">Chance</span>: apply one probability to the selection.</li>
+    </ul>
+
+    <h2 id="synth">8. The synth</h2>
+    <p>Tap the <span class="ui">Synth</span> chip.</p>
+    <h3>Synth · sound</h3>
+    <ul>
+      <li>Three engines: <span class="ui">East</span> (saw and square with a resonant filter), <span class="ui">West</span> (wavefolding and FM through a low-pass gate) and <span class="ui">Boom</span> (a deep sine bass that drops in pitch, for booming bass lines).</li>
+      <li>The <span class="ui">Preset</span> menu has factory sounds (Acid bass, Sub bass, Pluck, Soft lead, Boom bass, Growl bass, Slide bass, West drone and more) and your own; <span class="ui">Save as new preset…</span> keeps a sound for every project.</li>
+      <li>Envelope: <span class="ui">Note length</span>, <span class="ui">Attack</span>, <span class="ui">Decay</span>, <span class="ui">Sustain</span>, <span class="ui">Release</span>, plus <span class="ui">Glide</span> for slides and <span class="ui">Accent</span>.</li>
+      <li><span class="ui">Echo</span>, <span class="ui">Reverb</span> and <span class="ui">Through tape</span> sends, <span class="ui">Level</span> and <span class="ui">Octave</span>.</li>
+      <li><span class="ui">Duck</span>: choose a drum pad as the <span class="ui">Key</span> and the synth dips each time it hits (<span class="ui">Amount</span>, <span class="ui">Release</span>), so a kick and a bass line don't pile up.</li>
+    </ul>
+    <h3>Synth · steps</h3>
+    <ul>
+      <li><span class="ui">Notes play</span> sends the notes to the synth or to any drum pad, which then plays them in tune (with an <span class="ui">Oct</span> setting). Pad notes follow that reel's mute and solo, and also play when the synth is soloed.</li>
+      <li><span class="ui">Sequencer</span>: <span class="ui">Linear</span> (steps) or <span class="ui">Cartesian</span> (a grid; see the next section).</li>
+      <li>Linear works like the drum sequencer, with notes: tap a step, then a key on the keyboard. Hold a step for −12 / −1 / +1 / +12, <span class="ui">Accent</span>, <span class="ui">Slide</span>, velocity, hits, chance and locks.</li>
+      <li><span class="ui">Octave ↓</span> / <span class="ui">Octave ↑</span> and <span class="ui">Transpose</span> move the whole line (or one bar).</li>
+    </ul>
+    <h3>Synth · arpeggio</h3>
+    <p><span class="ui">Arpeggiate</span> plays each note as a chord, one note at a time: choose the <span class="ui">Chord</span>, <span class="ui">Order</span> (up, down, up-down, random), <span class="ui">Rate</span> and <span class="ui">Octaves</span>. <span class="ui">Plays</span>: <span class="ui">Until next note</span> or <span class="ui">While note lasts</span>.</p>
+
+    <h2 id="cartesian">9. The Cartesian sequencer</h2>
+    <p>Choose <span class="ui">Cartesian</span> on <span class="ui">Synth · steps</span>. Instead of a line, notes sit in a 4×4 grid and a playhead moves around it, so the same 16 notes can make very different melodies.</p>
+    <h3>Moving</h3>
+    <ul>
+      <li><span class="ui">Move</span>: <span class="ui">X / Y</span> moves along rows and columns separately; <span class="ui">Path</span> follows a route (Rows, Zigzag, Columns, Column zigzag, Diagonals, Spiral).</li>
+      <li>Each axis (or the path) has its own <span class="ui">Clock</span>: <span class="ui">Every few steps</span>, <span class="ui">Euclidean rhythm</span>, <span class="ui">Follow a drum pad</span> (moves whenever that pad hits, including live finger-drumming) or <span class="ui">Chance each step</span>.</li>
+      <li>Direction: forward, backward, ping-pong or random.</li>
+      <li><span class="ui">Note on</span>: play on <span class="ui">Any move</span>, or only when <span class="ui">X moves</span> or <span class="ui">Y moves</span>.</li>
+      <li><span class="ui">Reset</span> sends the playhead to the top-left every few steps or bars, or on a drum pad.</li>
+    </ul>
+    <h3>Notes</h3>
+    <ul>
+      <li>Tap a cell to turn it on; hold it to edit (note, <span class="ui">Skip</span>, accent, slide, velocity, hits, chance).</li>
+      <li><span class="ui">Scale</span> and <span class="ui">Root</span> keep notes in key. <span class="ui">New notes</span> fills the cells with random in-scale notes; <span class="ui">From linear</span> copies the linear line in.</li>
+      <li><span class="ui">Capture to Linear</span> writes what the grid would play into the linear steps, so you can edit it note by note.</li>
+    </ul>
+    <h3>Output B</h3>
+    <p><span class="ui">B plays</span> sends a second line to another destination, for example the synth on one line and a tuned drum pad on the other. <span class="ui">Fill B notes…</span> makes B a harmony of A (a third, a fifth, an octave) or new notes. Use <span class="ui">Edit B</span> to choose which cells B plays on, and <span class="ui">B on its own clocks</span> to give B its own playhead and movement.</p>
+
+    <h2 id="live">10. Live reels and sound on sound</h2>
+    <p>Waveform-plus › <span class="ui">Record the synth live</span> or <span class="ui">Record the whole mix live</span> turns the selected reel into a loop that keeps recording while you play. It gets a splice on every beat, and its Grain pads jump back to a beat, so you can sequence instant beat-repeats of what just happened.</p>
+    <ul>
+      <li><span class="ui">Records</span>: <span class="ui">Synth</span> or <span class="ui">Whole mix</span>. The whole mix includes the reel itself.</li>
+      <li><span class="ui">Keep</span>: how much of the loop each pass keeps. At 0 each pass replaces the last; higher values layer pass over pass (sound on sound), with older layers fading slowly. A soft ceiling stops the layers running away.</li>
+      <li>Bars: 1, 2 or 4. Changing it starts the loop again, empty.</li>
+      <li><span class="ui">Freeze</span> stops recording and keeps the loop (it's saved with the project); <span class="ui">Record</span> picks up again.</li>
+      <li><span class="ui">Stop recording, keep as a reel</span> turns the loop into an ordinary reel.</li>
+    </ul>
+    <p class="note">Recording the synth: mute the synth part to hear only the reel's grainy version of it. It keeps recording while muted.</p>
+
+    <h2 id="compose">11. Compose</h2>
+    <p>The <span class="ui">Compose</span> card writes a part for you. Pick a <span class="ui">Feel</span> (<span class="ui">Sparse</span>, <span class="ui">Groove</span>, <span class="ui">Busy</span> or <span class="ui">Ambient</span>) and tap <span class="ui">Compose</span>.</p>
+    <ul>
+      <li>On a reel, it listens to each splice, gives it a role (loop, kick, snare, hat, perc, tone, texture) and writes pads and steps. <span class="ui">Ambient</span> turns the reel into a slow, drifting drone.</li>
+      <li>On a drum kit part, it writes a beat. On the synth, it writes a bass line in the reel's key (or a slow pad for Ambient).</li>
+      <li><span class="ui">Also make Intro / Main / Break scenes</span> builds scenes and a song too.</li>
+      <li><span class="ui">Compose again</span> tries another take; <span class="ui">Undo compose</span> puts everything back.</li>
+    </ul>
+    <p class="note">Compose works best on a reel that's been sliced at its hits first (Edit… › Transients › Slice).</p>
+
+    <h2 id="scenes">12. Scenes and song</h2>
+    <h3>Scenes</h3>
+    <p>A scene is a snapshot of the arrangement: the length, every part's steps, chances and mutes. Sounds aren't included unless you turn on <span class="ui">Also save</span> › <span class="ui">Reel sounds</span>, <span class="ui">Synth</span> or <span class="ui">Effects</span>.</p>
+    <ul>
+      <li><span class="ui">Save scene</span> (the + tile) saves what's playing.</li>
+      <li>Tap a scene to switch to it. While playing, it switches at the start of the next loop (tap again to cancel).</li>
+      <li>Edits to the current scene show <span class="ui">Save</span>, <span class="ui">Save as copy</span> and <span class="ui">Revert</span>.</li>
+      <li>Long-press a scene to rename, duplicate, overwrite, add it to the song, or delete it.</li>
+    </ul>
+    <h3>Song</h3>
+    <p>Add scenes to the song with a number of repeats (1–64), reorder them, and turn on <span class="ui">Song mode</span>: Play then runs the song from the top, and tapping a line starts from there. <span class="ui">Loop</span> repeats the song.</p>
+
+    <h2 id="lfos">13. LFOs and parameter locks</h2>
+    <h3>LFOs</h3>
+    <p>There are 8 LFOs. Hold a knob (or long-press a slider's name) to open its LFO sheet, then tap <span class="ui">New LFO</span> or join an LFO that's already running.</p>
+    <ul>
+      <li><span class="ui">Shape</span>: sine, triangle, saw, square or random.</li>
+      <li><span class="ui">Sync to tempo</span> for rates from 1/16 to 4 bars, or free from 0.02 to 20 Hz.</li>
+      <li><span class="ui">Depth</span>: ±100%; negative moves the knob the other way.</li>
+      <li><span class="ui">Add target</span>: one LFO can move up to four knobs, each with its own depth.</li>
+      <li><span class="ui">Source</span>: besides a wave, <span class="ui">Grid X</span> and <span class="ui">Grid Y</span> follow the Cartesian playhead, so a knob can change with where the melody is.</li>
+      <li><span class="ui">Stop moving this</span> removes the LFO from a knob. The <span class="ui">LFOs</span> card lists all eight.</li>
+    </ul>
+    <h3>Parameter locks</h3>
+    <p>Hold a step, then <span class="ui">Lock a knob</span>: that knob takes its own value on that step only. Steps with locks show a small diamond. This works for reel knobs on drum steps and synth knobs on synth steps.</p>
+
+    <h2 id="effects">14. Effects: echo, reverb, tape</h2>
+    <p>The <span class="ui">Effects</span> card is shared by every part; each part sets how much it sends.</p>
+    <ul>
+      <li><strong>Echo</strong>: <span class="ui">Time</span> (synced note lengths, or <span class="ui">Free</span> with <span class="ui">Speed</span>), <span class="ui">Feedback</span> (past 100% it builds on its own), <span class="ui">Tone</span> and <span class="ui">Return</span>.
+        <ul>
+          <li><span class="ui">Throw</span>: hold to send the part you're editing fully into the echo.</li>
+          <li><span class="ui">Hold</span>: freeze the echo loop. Tap the pulsing Echo chip in the top bar to release it.</li>
+        </ul>
+      </li>
+      <li><strong>Space</strong>: <span class="ui">Reverb size</span> and <span class="ui">Master level</span>.</li>
+      <li><strong>Tape</strong>: <span class="ui">Wow</span>, <span class="ui">Flutter</span>, <span class="ui">Drive</span>, <span class="ui">Tone</span>, <span class="ui">Hiss</span> and <span class="ui">Age</span> (worn-tape dropouts).</li>
+    </ul>
+
+    <h2 id="projects">15. Projects, undo and export</h2>
+    <h3>Projects</h3>
+    <p>Tap the project name. <span class="ui">Save</span>, <span class="ui">Save As…</span>, <span class="ui">Copy…</span> (save a snapshot under a new name and keep working), and <span class="ui">New</span>. Tap a project to open it; swipe or long-press to duplicate, rename or delete. The session also saves itself every minute and when you leave the app, and reopens where you left off.</p>
+    <h3>Undo</h3>
+    <p>Up to 60 steps of undo and redo for patterns, pads, knobs, LFOs, mutes, scenes and the song. Audio and splice changes have their own <span class="ui">Undo</span> buttons on the Reel card and in the editor. History is cleared when you open a project or add or remove a reel.</p>
+    <h3>Export</h3>
+    <ul>
+      <li><span class="ui">Bounce audio</span>: records 1–16 loops of the pattern, or the whole song, to a 24-bit stereo WAV with the echo and reverb tails.</li>
+      <li><span class="ui">MIDI file</span>: one pass of the pattern, a drum track per reel (pads on notes 36–51, channel 10) and the synth line on channel 1.</li>
+    </ul>
+    <p>Both open the share sheet and are also saved to <strong>Beast ModeL › Exports</strong> in the Files app.</p>
+
+    <h2 id="sync">16. Sync with other apps and gear</h2>
+    <p>Tap <span class="ui">Sync</span> at the bottom of the <span class="ui">Sequencer</span> card (select a reel to see it).</p>
+    <ul>
+      <li><strong>MIDI clock</strong>: <span class="ui">Send</span> makes Beast ModeL the clock (tempo plus start/stop) for other apps and gear; <span class="ui">Follow</span> takes tempo and start/stop from incoming clock.</li>
+      <li><strong>Ableton Link</strong>: share tempo and beat with other Link apps on the same Wi-Fi, and optionally start and stop together.</li>
+      <li><span class="ui">Network MIDI</span> makes the app reachable from a Mac or other apps over Wi-Fi; <span class="ui">Bluetooth MIDI devices…</span> pairs Bluetooth MIDI gear. USB MIDI interfaces work without setup.</li>
+    </ul>
+
+    <h2 id="recipes">17. Recipes</h2>
+    <h3>Ambient drone from a drum loop</h3>
+    <ol>
+      <li>Load a drum loop. In <span class="ui">Edit…</span>, find a splice between hits (or drag marker 1 past the first hit).</li>
+      <li>Set <span class="ui">Plays</span> to <span class="ui">Always</span> and <span class="ui">At the end</span> to <span class="ui">Back and forth</span>.</li>
+      <li>Turn <span class="ui">Speed</span> down towards the centre so it becomes a low rumble, and raise <span class="ui">Size</span> and <span class="ui">Density</span>.</li>
+      <li>Add reverb and a slow LFO on <span class="ui">Position</span>. Or just try Compose with <span class="ui">Ambient</span>.</li>
+    </ol>
+    <h3>Beat-repeat from a live reel</h3>
+    <ol>
+      <li>Put a beat or a bass line on another part, then on an empty reel choose <span class="ui">Record the whole mix live</span>.</li>
+      <li>Set <span class="ui">Keep</span> to 0 and the reel's <span class="ui">Plays</span> to <span class="ui">Sequencer</span>.</li>
+      <li>Program a few of the reel's Grain pads on the last steps of the bar: they jump back to the beats that just played.</li>
+    </ol>
+    <h3>Layered loop that builds itself</h3>
+    <ol>
+      <li><span class="ui">Record the whole mix live</span> on a reel, with <span class="ui">Keep</span> around 60–80%.</li>
+      <li>Play something for a few bars, then mute or change it. The reel carries on, layering each pass over the last.</li>
+      <li>Raise the reel's level for denser layers; <span class="ui">Freeze</span> when you like it.</li>
+    </ol>
+    <h3>Cartesian bass into a tuned drum</h3>
+    <ol>
+      <li>On the synth, choose <span class="ui">Cartesian</span> and tap <span class="ui">New notes</span> with a <span class="ui">Scale</span>.</li>
+      <li>Set the X clock to <span class="ui">Follow a drum pad</span> (your kick) so the melody moves with the beat.</li>
+      <li>Set <span class="ui">B plays</span> to a tom or a <span class="ui">Modal</span> pad, <span class="ui">Fill B notes…</span> › <span class="ui">A + a fifth</span>.</li>
+    </ol>
+  </main>
+  <footer class="site">
+    Beast ModeL for iPhone and iPad · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a>
+  </footer>
+</body>
+</html>
