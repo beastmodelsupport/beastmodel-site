@@ -38,7 +38,7 @@
         <li><a href="#compose">Auto-Compose</a></li>
         <li><a href="#scenes">Scenes and song</a></li>
         <li><a href="#lfos">LFOs and parameter locks</a></li>
-        <li><a href="#effects">Effects: echo, reverb, tape</a></li>
+        <li><a href="#effects">Effects: echo, reverb, drive, tape</a></li>
         <li><a href="#projects">Projects, undo and export</a></li>
         <li><a href="#sync">Sync with other apps and gear</a></li>
         <li><a href="#recipes">Recipes</a></li>
@@ -305,7 +305,7 @@
     <h3>Parameter locks</h3>
     <p>Hold a step, then <span class="ui">Lock a knob</span>: that knob takes its own value on that step only. Steps with locks show a small diamond. This works for reel knobs on drum steps and synth knobs on synth steps.</p>
 
-    <h2 id="effects">14. Effects: echo, reverb, tape</h2>
+    <h2 id="effects">14. Effects: echo, reverb, drive, tape</h2>
     <p>The <span class="ui">Effects</span> card is shared by every part; each part sets how much it sends on its own <span class="ui">Mix</span> card.</p>
     <ul>
       <li><strong>Echo</strong>: <span class="ui">Time</span> (synced note lengths, or <span class="ui">Free</span> with <span class="ui">Speed</span>), <span class="ui">Feedback</span> (past 100% it builds on its own), <span class="ui">Tone</span> and <span class="ui">Return</span>.
@@ -320,6 +320,15 @@
       <li>How much each part sends into the echo, reverb and tape is on that part's own <strong>Mix</strong> card (and in the jump bar): <span class="ui">Echo send</span>, <span class="ui">Reverb send</span>, <span class="ui">Hit level</span> and <span class="ui">Hits through tape</span> for a reel or kit; <span class="ui">Level</span>, sends, <span class="ui">Through tape</span> and ducking for the synth. Each pad can also have its own sends, on the pad card.</li>
       <li><strong>Tape</strong>: <span class="ui">Wow</span>, <span class="ui">Flutter</span>, <span class="ui">Drive</span>, <span class="ui">Tone</span>, <span class="ui">Hiss</span> and <span class="ui">Age</span> (worn-tape dropouts). The synth has a <span class="ui">Tape bypass</span> switch (on its sound card and the Mix card) for a perfectly clean, steady sound. Wow and flutter move the whole mix, so a part only partly through the tape stays in one piece; Drive, Tone, Hiss and Age apply only to what goes through the tape.</li>
     </ul>
+
+    <h3>Drive</h3>
+    <p>Three pedals in a chain, <span class="ui">Synth pedal</span> → <span class="ui">Octave fuzz</span> → <span class="ui">Distortion</span>, each switched on or off. Under <span class="ui">Through the pedals</span>, set how much of each reel and each synth engine goes through them: 100% is all of it (its echo and reverb sends then hear the pedal sound), in between blends clean and driven. Everything sent shares one chain, as if plugged into the same pedals, so two parts at once interact.</p>
+    <ul>
+      <li><strong>Synth pedal</strong>: turns what it hears into a synth. Mix <span class="ui">Sub octave</span> (a square an octave down), <span class="ui">Input</span>, <span class="ui">Octave up</span> and <span class="ui">Square</span>, into a resonant filter that sweeps from <span class="ui">Start</span> to <span class="ui">Stop</span> over <span class="ui">Rate</span> on every new note. <span class="ui">Trigger</span> sets how easily a note starts the sweep; <span class="ui">Attack</span> fades each note in.</li>
+      <li><strong>Octave fuzz</strong>: fuzz plus a voice two octaves down; <span class="ui">Blend</span> goes from one to the other. It tracks single notes best: bass lines and leads. On drums, chords and voices it sputters and glitches.</li>
+      <li><strong>Distortion</strong>: a small-box distortion, more gain on the mids and top than the bass, clipped by diodes. <span class="ui">Distortion</span> and <span class="ui">Output</span>.</li>
+    </ul>
+    <p>The pitch-following pedals (Synth pedal and Octave fuzz) work best on one clear note at a time, so they're happiest on the synth's bass or lead, or a sung single line. Distortion suits anything: drums get crunch and sustain, voices get grit.</p>
 
     <h3>Compressor</h3>
     <p>The last thing before <span class="ui">Master level</span>, on the whole mix. <span class="ui">Threshold</span> (−40 to 0 dB) and <span class="ui">Ratio</span> (1:1 to 20:1) set how much it turns down, with a soft knee; <span class="ui">Attack</span> (0.3 to 100 ms) and <span class="ui">Release</span> (30 ms to 1.5 s) how quickly; <span class="ui">Makeup</span> turns it back up (to +24 dB); <span class="ui">Mix</span> below 100% blends in the uncompressed mix (parallel compression). The meter shows how much it's turning down right now. <span class="ui">Presets</span> has starting points: Glue, Punch, Parallel smash, Pump, Limiter and Even out. Every control can be moved by an LFO or Function: a Function on Threshold or Mix, triggered by the kick, makes the mix pump.</p>
