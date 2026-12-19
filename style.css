@@ -59,3 +59,8 @@ footer.site a { color: var(--muted); }
 .engines section:nth-child(5n+3) h3 { color: var(--violet); }
 .engines section:nth-child(5n+4) h3 { color: var(--rose); }
 .engines h3 { margin-top: 1rem; }
+
+.store { display: inline-block; padding: 12px 22px; border-radius: 12px; background: var(--amber); color: #111;
+         font-weight: 700; text-decoration: none; }
+.store:hover { color: #111; background: #ffc773; }
+.store-note { font-size: 0.9em; opacity: 0.7; margin-top: 0; }
