@@ -30,65 +30,105 @@
     </section>
 
     <div class="cards">
-      <div class="card"><h3>Reels</h3><p>Up to four reels of sound, each cut into splices and played as clouds of grains, from a drum loop to a slow drone.</p></div>
-      <div class="card"><h3>Pads</h3><p>Sixteen pads per reel: grain jumps, one-shot hits, built-in drum sounds and tuned physical models.</p></div>
-      <div class="card"><h3>Two sequencers</h3><p>A step sequencer for beats and a grid sequencer that wanders across notes on its own clocks.</p></div>
-      <div class="card"><h3>Synth</h3><p>Three engines for bass and leads, with steps and an arpeggiator, that can also play your pads in tune.</p></div>
-      <div class="card"><h3>Live reels</h3><p>Record the synth or the whole mix as it plays and layer it, pass after pass, into the reel.</p></div>
-      <div class="card"><h3>Scenes &amp; song</h3><p>Save arrangements as scenes and chain them into a song.</p></div>
-      <div class="card"><h3>Movement</h3><p>LFOs on almost any knob, per-step parameter locks, echo, reverb and tape wear.</p></div>
-      <div class="card"><h3>Plays well with others</h3><p>MIDI clock and Ableton Link sync, and export to audio or a MIDI file.</p></div>
+      <div class="card"><h3>Reels</h3><p>Four reels of sound, each cut into up to 64 splices and played as grains, as tape, or as clouds, from a drum loop to a slow drone.</p></div>
+      <div class="card"><h3>Pads</h3><p>64 pads per reel in four banks: grain jumps, samples, and five synthesized drum models with 59 factory sounds.</p></div>
+      <div class="card"><h3>12 synth models</h3><p>Subtractive, FM, wavetable, west-coast, analog polys and hard monos, with 145 factory sounds. Play one, or stack them all at once.</p></div>
+      <div class="card"><h3>Sequencers</h3><p>A step sequencer, clips with a piano roll, a Cartesian grid that wanders across notes, an arpeggiator and chord keys.</p></div>
+      <div class="card"><h3>Compose</h3><p>Write drums, bass and an arrangement in 12 genres, or from the splices of your own reel. Signal analysis, no AI.</p></div>
+      <div class="card"><h3>Movement</h3><p>8 LFOs, 4 Functions and 8 Patches of utility modules, plus per-step parameter locks and motion recording.</p></div>
+      <div class="card"><h3>Effects</h3><p>Echo, two reverbs, tape, drive pedals, Heat, a granular harmonizer, and effects saved with every sound.</p></div>
+      <div class="card"><h3>Plays well with others</h3><p>MIDI in, out and clock, Ableton Link with audio, an AUv3 instrument plugin, stems, MIDI files and ringtones.</p></div>
     </div>
 
     <h2 id="engines">Under the hood</h2>
-    <p>BeastModL is built like a small modular rig: separate engines you patch together, many of them following designs that modular and Eurorack players will recognise, all running live on the phone.</p>
+    <p>BeastModL is built like a small modular rig: separate engines you patch together, many of them following designs that synth, modular and Eurorack players will recognise, all running live on your iPhone, iPad or Apple silicon Mac. A CPU meter shows what each part costs.</p>
 
     <div class="engines">
       <section>
-        <h3>Reels · two granular engines</h3>
+        <h3>Reels · three engines</h3>
         <ul>
-          <li><strong>Concrète</strong>: tape-music splicing. Cut a reel into up to 64 splices, play them at varispeed from 4× reverse to 4× forward, and spray up to 96 overlapping grains with their own pitch, position and stereo spread. Each splice can keep its own settings.</li>
-          <li><strong>Cloud</strong>: a granular cloud. A Start, Wrap and Scan window over the splice, grains from 20&nbsp;ms to 4&nbsp;s at up to 131 per second, seven grain envelopes, a filter on every grain, random spray on pitch, size and tone, and tempo sync.</li>
-          <li><strong>Two filters per reel</strong>: a 24&nbsp;dB/oct zero-delay-feedback ladder, state-variable low, band and high-pass, a notch and a ring modulator, in series or parallel, with stereo Width.</li>
+          <li><strong>Four reels</strong> (A–D), each up to 64 splices. 20 starter reels to begin with, or load, record or resample your own.</li>
+          <li><strong>Concrète</strong>: tape-music splicing. Varispeed from 4× reverse to 4× forward and up to 96 overlapping grains with their own pitch, position and stereo spread. Each splice can keep its own settings.</li>
+          <li><strong>Cloud</strong>: a granular cloud. A Start, Wrap and Scan window over the splice, grains from 20&nbsp;ms to 4&nbsp;s at up to 131 per second, seven grain envelopes, random spray on pitch, size and tone, and tempo sync.</li>
+          <li><strong>Tape</strong>: the splice played straight, no grains.</li>
+          <li><strong>Two filters per reel</strong> from eight types (ladder, low, band, high, notch, ring, comb and OTA), in series or parallel, with stereo Width and an envelope; plus its own compressor and hiss reduction.</li>
+          <li><strong>Reel editor</strong>: tap-chop, slice on transients, Stretch, key and note detection, and turn a reel into a wavetable or a ringtone.</li>
           <li><strong>Live resampling</strong>: record the synth or the whole mix back into a reel and layer it, sound on sound.</li>
         </ul>
       </section>
       <section>
-        <h3>Synth · three engines</h3>
+        <h3>Synth · 12 models</h3>
+        <p>All twelve live in one Synth part and can play at once, each with its own route (keys, clip, the Cartesian grid, or doubling another model's line), level, pan, sends, arpeggiator and eight clips. Save several together as a Stack. Several models are two or three synths in one, so each fills gaps the others leave.</p>
         <ul>
-          <li><strong>East</strong>: subtractive. Band-limited saw and square, a detuned saw and a sub into a resonant 24&nbsp;dB ladder filter with its own envelope, accent and glide.</li>
-          <li><strong>West</strong>: west-coast. Sine or triangle with FM into a wavefolder (fold and symmetry) and a vactrol-style low-pass gate that pings on every note.</li>
-          <li><strong>Boom</strong>: a sine bass that drops onto the note, with click, added harmonics for small speakers, and drive from warm to growling.</li>
-          <li>Plus an arpeggiator, sidechain ducking from any drum pad, and per-step parameter locks.</li>
+          <li><strong>East</strong>: subtractive, laid out like the classic three-oscillator mono: six waves, noise and feedback into a 24&nbsp;dB ladder, accent and glide.</li>
+          <li><strong>West</strong>: a west-coast complex oscillator. Two oscillators with exponential or through-zero FM, hard and soft sync and cross paths, into a wavefolder or Harmonic shaper and a low-pass gate that pings on every note.</li>
+          <li><strong>Boom</strong>: a sine bass that drops onto the note, with click, added harmonics for small speakers, and drive.</li>
+          <li><strong>Cluster</strong>: 16 sine oscillators fanned across scales and chords, with Twist, Warp, cross FM and Shimmer.</li>
+          <li><strong>Vx</strong>: a late-70s style eight-voice poly with morphing oscillators, a sub, a modelled ladder and poly mod.</li>
+          <li><strong>Six</strong>: 16-voice, six-operator FM with 32 algorithms and classic envelopes, plus extra operator waves, Ring and Fold modes, macros and an optional filter on every voice.</li>
+          <li><strong>Acid</strong>: one oscillator into a squelchy four-pole filter, for the classic bass line.</li>
+          <li><strong>Duo</strong>: two synths in one. A 70s duophonic slider-panel synth with ring mod and sample and hold, and a paraphonic ladder mono with looping envelopes and drive.</li>
+          <li><strong>Io</strong>: an early-80s eight-voice analog poly with cross-mod, sync, Poly, Unison and Solo, and drift on every voice.</li>
+          <li><strong>Scan</strong>: wavetable in three eras: the early-80s 8-bit tables, their 1989 successor, and a modern band-limited engine with warps, shapers, motion paths and seven filters. Make wavetables from your own splices.</li>
+          <li><strong>Octo</strong>: a modern eight-voice poly with a mod oscillator, two ladders in series, parallel or stereo, a mod matrix, its own delay, and two sounds at once (split or stacked).</li>
+          <li><strong>Aggro</strong>: a hard two-oscillator ladder mono with a feedback loop, folder, cross FM, sync and audio-rate filter FM.</li>
+          <li>Scan, Octo and Aggro are the <strong>Model Pack</strong>: they always play, and keeping work made with them needs the pack.</li>
         </ul>
       </section>
       <section>
         <h3>Drums · six ways to make a hit</h3>
         <ul>
-          <li><strong>Additive</strong>: a bank of sine partials you can spread, morph and fold, for kicks, toms, bells, FM-style bass and gnarly metallic hits.</li>
+          <li><strong>64 pads per reel</strong> in four banks of 16, on a 32-voice sampler with four choke groups.</li>
+          <li><strong>Additive</strong>: a bank of sine partials you can spread, morph and fold, for kicks, toms, bells and gnarly metallic hits.</li>
           <li><strong>Karplus</strong>: Karplus-Strong physical modelling, from a plucked string to a noisy drum skin.</li>
           <li><strong>Physical</strong>: modal synthesis with 24 resonant modes, so you can strike skins, bars, plates and bells of wood, metal or glass.</li>
-          <li><strong>Analog</strong>: drum-machine voices built the way the classic circuits worked (a swept sine kick, a two-oscillator snare with noise, six-square-wave metallic hats), with Grit for early-sampler crunch.</li>
-          <li><strong>Complex</strong>: a struck complex oscillator: two oscillators with FM, sync and cross-modulation into a wavefolder or harmonic shaper, through a low-pass gate. Folded kicks, bongos, wood, growling toms, metal, glass bells and outright chaos.</li>
-          <li>Every pad sound has a <strong>Comb</strong> that rings it at a pitch, and Additive, Physical and Complex pads can be modulated live.</li>
-          <li><strong>Samples and splices</strong> on a 32-voice sampler with choke groups, and any synth line can play a pad in tune.</li>
+          <li><strong>Analog</strong>: drum-machine voices built the way the classic circuits worked, with Grit for early-sampler crunch, and three ready-made kits.</li>
+          <li><strong>Complex</strong>: a struck complex oscillator: FM, sync and cross-modulation into a wavefolder or harmonic shaper, through a low-pass gate.</li>
+          <li><strong>Samples and splices</strong>, or render any synth sound onto a pad with Make hit.</li>
+          <li>Every pad sound has a <strong>Comb</strong> that rings it at a pitch. Additive, Physical and Complex pads play live, so LFOs can move them while they ring. Any synth line can play a pad in tune.</li>
         </ul>
       </section>
       <section>
-        <h3>Sequencing and modulation</h3>
+        <h3>Sequencing and composing</h3>
         <ul>
-          <li><strong>Step sequencer</strong>: up to 16 bars, ratchets, per-step probability and parameter locks, Euclidean rows, a different loop length per pad, and Mutate.</li>
-          <li><strong>Cartesian sequencer</strong>: a 4×4 note grid with separate X and Y clocks (steps, Euclidean, chance, or following a drum pad), six paths, resets and two outputs, one of which can play a drum pad.</li>
-          <li><strong>8 LFOs</strong>, each moving up to four knobs, synced or free, including the Cartesian grid position as a source.</li>
-          <li><strong>Scenes and song</strong> for arranging and performing.</li>
+          <li><strong>Step sequencer</strong>: up to 16 bars, ratchets, per-step chance, velocity and parameter locks, Euclidean rows, Rhythm, Mutate, and a different length per sequence for odd meters.</li>
+          <li><strong>Clips</strong>: eight per synth model, with free note timing, a step view and a full-screen piano roll. Record from the keys or import a MIDI file.</li>
+          <li><strong>Cartesian sequencer</strong>: a 4×4 note grid with separate X and Y clocks (steps, Euclidean, chance, or a drum pad), six paths, 11 scales and two outputs, one of which can play a drum pad.</li>
+          <li><strong>Arpeggiator</strong> with nine patterns, and <strong>chord keys</strong> that harmonize in the song's key.</li>
+          <li><strong>Motion recording</strong>: move a knob while it plays and the steps remember it.</li>
+          <li><strong>Compose</strong>: drums and bass in 12 genres and 38 styles, or a whole arrangement from the splices of your own reel.</li>
+          <li><strong>Scenes and song</strong>: save arrangements as scenes and chain them on a song timeline.</li>
+          <li><strong>Sidechain ducking</strong> from any drum pad.</li>
+        </ul>
+      </section>
+      <section>
+        <h3>Modulation</h3>
+        <ul>
+          <li><strong>8 LFOs</strong>, each moving up to four knobs, synced or free, with a 16-step shape and the Cartesian grid as sources.</li>
+          <li><strong>4 Functions</strong>: envelopes that fire on notes, pad hits, steps or each other, and can cycle or follow.</li>
+          <li><strong>8 Patches</strong>: wire-free chains of up to eight utility modules from 15 kinds, among them attenuverter, VCA, sample and hold, quantizer, slew, comparator, clock divider, looping random and a scope.</li>
+          <li>Mod wheel and aftertouch as sources. Sounds keep their movement when saved or shared.</li>
         </ul>
       </section>
       <section>
         <h3>Effects</h3>
         <ul>
-          <li><strong>Echo</strong> with tape-style runaway feedback past 100%, Hold to freeze the loop and Throw to send a part into it.</li>
-          <li><strong>Reverb</strong>: an eight-line feedback delay network, dark and lush.</li>
-          <li><strong>Tape</strong>: wow, flutter, saturation, hiss and worn-tape dropouts.</li>
+          <li><strong>Echo</strong> in five types (tape, digital, ping-pong, reverse, multi-head) with runaway feedback past 100%, Hold to freeze the loop, Throw, and an XY echo pad.</li>
+          <li><strong>Two reverbs</strong>, A and B, each in five types (cloud, room, hall, plate, spring) with shimmer, swell and freeze, so one sound can sit in a small room while another floats in a hall.</li>
+          <li><strong>Tape</strong>: wow, flutter, drive, hiss and age.</li>
+          <li><strong>Drive pedals</strong>: a chain of eight (envelope filter, synth pedal, octave fuzz, distortion, filter, EQ, phaser, tremolo) with a send from every part.</li>
+          <li><strong>Per-sound effects</strong> saved with each sound, and a <strong>Filter</strong> with ten filter characters.</li>
+          <li><strong>Heat</strong> on the whole mix, <strong>Chord grains</strong>, a granular harmonizer, a ten-band mix EQ and compressors.</li>
+        </ul>
+      </section>
+      <section>
+        <h3>Connections</h3>
+        <ul>
+          <li><strong>MIDI</strong>: play from a keyboard with velocity, wheels and aftertouch, drums on channel 10, clock in and out, and MIDI tracks that play your other gear.</li>
+          <li><strong>Ableton Link</strong> for tempo and start, plus Link Audio in both directions.</li>
+          <li><strong>AUv3 instrument plugin</strong>: the app in a window inside your DAW, with reels, every synth model, eight macros and host tempo.</li>
+          <li><strong>Export</strong>: a WAV mix, stems, MIDI files and ringtones. Share projects, sounds, banks and kits as files.</li>
+          <li>Play and stop from AirPods, the lock screen or a keyboard's spacebar.</li>
         </ul>
       </section>
     </div>
