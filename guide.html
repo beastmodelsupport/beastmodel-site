@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Guide · BeastModL</title>
-  <meta name="description" content="How to use BeastModL: reels, pads, sequencers, twelve synth models, clips, scenes, live reels, effects, sync, the plugin and export.">
+  <meta name="description" content="How to use BeastModL: reels, pads, sequencers, thirteen synth models, clips, scenes, live reels, effects, sync, the plugin and export.">
   <link rel="icon" href="favicon.png">
   <link rel="apple-touch-icon" href="icon.png">
   <link rel="stylesheet" href="style.css">
@@ -21,7 +21,7 @@
   </header>
   <main>
     <h1>Guide</h1>
-    <p class="lede muted">BeastModL starts from any sound: cut it into splices, play them as drum hits or clouds of grains, add twelve synth models, sequence beats, bass lines and chords in steps, clips or a Cartesian grid, resample what you play, and arrange it all into scenes and a song to perform. It runs on iPhone, iPad and Apple silicon Macs, and as a plugin inside other music apps.</p>
+    <p class="lede muted">BeastModL starts from any sound: cut it into splices, play them as drum hits or clouds of grains, add thirteen synth models, sequence beats, bass lines and chords in steps, clips or a Cartesian grid, resample what you play, and arrange it all into scenes and a song to perform. It runs on iPhone, iPad and Apple silicon Macs, and as a plugin inside other music apps.</p>
 
     <nav class="toc" aria-label="Contents">
       <ol>
@@ -32,7 +32,7 @@
         <li><a href="#grains">Grains: the three engines</a></li>
         <li><a href="#pads">Pads</a></li>
         <li><a href="#sequencer">The step sequencer</a></li>
-        <li><a href="#synth">The synth: twelve models</a></li>
+        <li><a href="#synth">The synth: thirteen models</a></li>
         <li><a href="#clips">Clips, the piano roll and the keys</a></li>
         <li><a href="#cartesian">The Cartesian sequencer</a></li>
         <li><a href="#live">Live reels and sound on sound</a></li>
@@ -219,7 +219,8 @@
       <li><span class="ui">Loop bar</span> repeats one bar while you work on it; <span class="ui">Lock bar</span> protects a bar from edits.</li>
       <li><span class="ui">Motion</span> records knob moves into the pattern as you play; hold it to clear them.</li>
       <li><span class="ui">Plays</span>: <span class="ui">Steps</span>, or <span class="ui">Cartesian</span>, where the bank's 16 pads sit in a 4×4 grid and a playhead moves around it (see <a href="#cartesian">the Cartesian sequencer</a>).</li>
-      <li><span class="ui">Tempo</span> (40–200 BPM, fine-tune with − / +), <span class="ui">Swing</span> (50–75%), <span class="ui">Pad gate</span>, <span class="ui">Stop</span> (<span class="ui">At once</span>, <span class="ui">Bar end</span> or <span class="ui">On the 1</span>, the default) and <span class="ui">Sync</span> sit at the bottom of the card. Stop is one setting for the whole app; it's also in the popover under the <span class="ui">BPM</span> button at the top.</li>
+      <li><span class="ui">Tempo</span> (40–200 BPM, fine-tune with − / +), <span class="ui">Pad gate</span>, <span class="ui">Stop</span> (<span class="ui">At once</span>, <span class="ui">Bar end</span> or <span class="ui">On the 1</span>, the default) and <span class="ui">Sync</span> sit at the bottom of the card. Stop is one setting for the whole app; it's also in the popover under the <span class="ui">BPM</span> button at the top.</li>
+      <li><span class="ui">Swing</span> (50–75%) and <span class="ui">Feel</span> time the whole song, so they're in the <span class="ui">BPM</span> popover. Feel humanizes it: each reel and the synth land up to ±12 ms off the grid, differently every step, as players do, on top of the swing. Notes you play live aren't moved. At 0 everything is on the grid.</li>
     </ul>
     <h3>Select</h3>
     <p>Tap <span class="ui">Select</span>, then drag across steps (or use <span class="ui">Bar</span> / <span class="ui">All</span>, and <span class="ui">Pad</span> / <span class="ui">All pads</span>). Then:</p>
@@ -233,8 +234,8 @@
       <li><span class="ui">To scenes</span>: copy the selection into other scenes.</li>
     </ul>
 
-    <h2 id="synth">8. The synth: twelve models</h2>
-    <p>Tap the <span class="ui">Synth</span> chip. The synth is one part holding twelve models: <strong>East</strong>, <strong>West</strong>, <strong>Boom</strong>, <strong>Cluster</strong>, <strong>Vx</strong>, <strong>Six</strong>, <strong>Acid</strong>, <strong>Duo</strong>, <strong>Io</strong>, <strong>Scan</strong>, <strong>Octo</strong> and <strong>Aggro</strong>. Any number can play at once, each with its own sound, notes, arpeggiator, level and sends.</p>
+    <h2 id="synth">8. The synth: thirteen models</h2>
+    <p>Tap the <span class="ui">Synth</span> chip. The synth is one part holding thirteen models: <strong>East</strong>, <strong>West</strong>, <strong>Boom</strong>, <strong>Cluster</strong>, <strong>Vx</strong>, <strong>Six</strong>, <strong>Acid</strong>, <strong>Duo</strong>, <strong>Io</strong>, <strong>Scan</strong>, <strong>Octo</strong>, <strong>Aggro</strong> and <strong>PCM</strong>. Any number can play at once, each with its own sound, notes, arpeggiator, level and sends.</p>
     <h3>Synth · models</h3>
     <ul>
       <li>Tap a model to edit it. Under each name is what plays it.</li>
@@ -270,8 +271,10 @@
       <li><strong>Scan</strong>: a wavetable synth with three <span class="ui">Mode</span>s: <span class="ui">Classic</span>, <span class="ui">'89</span> (an eight-stage wave envelope and two LFOs) and <span class="ui">Modern</span> (two oscillators with warp, unison and a motion path). Use the factory tables, draw a wave, or make your own from a reel or a <span class="ui">Hit</span>.</li>
       <li><strong>Octo</strong>: an 8-voice two-oscillator poly with two sounds: <span class="ui">Play</span> <span class="ui">One sound</span>, <span class="ui">Split</span> the keyboard between them, or <span class="ui">Stack</span> them. FM between the oscillators, two filters and its own <span class="ui">Delay</span>.</li>
       <li><strong>Aggro</strong>: a hard one-voice mono: two oscillators, a sub and a fed-back mixer into a transistor ladder, with a <span class="ui">Mod bus</span>, two LFOs and an optional <span class="ui">Paraphonic</span> mode. Snarling basses and leads.</li>
+      <li><strong>PCM</strong>: recorded instruments, played back across the keys. The instrument menu at the top of the card picks one: <span class="ui">Upright Piano</span>, <span class="ui">Violins</span>, <span class="ui">Solo Violin</span>, <span class="ui">Solo Violin Pizzicato</span>, <span class="ui">Cellos</span>, <span class="ui">Cellos Pizzicato</span>, <span class="ui">Flute</span>, <span class="ui">French Horn</span> or <span class="ui">Harp</span>. Each note plays the nearest recording, with soft and loud layers and alternating takes so repeated notes don't sound the same. <span class="ui">Reverse</span> plays ringing instruments backwards, swelling into the note. <span class="ui">Recordings</span> sets how they play: <span class="ui">Start at</span> the <span class="ui">First sound</span> (the bow or breath) or <span class="ui">The tone</span>; <span class="ui">Channels</span>; <span class="ui">Start</span>; <span class="ui">Soft late</span> (soft notes start further in); <span class="ui">Loop fade</span>; <span class="ui">Length</span>; <span class="ui">Hold loops</span> (held instruments sustain while the key is down); and <span class="ui">Reset</span>. Then an amp envelope with <span class="ui">Rel. key</span>, a filter with its own envelope, <span class="ui">Velocity</span> (<span class="ui">Level</span>, <span class="ui">Tone</span>, <span class="ui">Blend</span> between the layers, and <span class="ui">Top</span>, how far the hardest note reaches into the loud layer), <span class="ui">Tune</span>, a pitch envelope, <span class="ui">Humanize</span>, and <span class="ui">Mode</span>: <span class="ui">Poly</span>, <span class="ui">Mono</span> or <span class="ui">Legato</span> (moves to the next note's recording without a new attack), with <span class="ui">Unison</span>, <span class="ui">Glide</span> and stereo <span class="ui">Width</span>.
+        <br><span class="ui">Add an instrument…</span> in the instrument menu makes your own from a folder of recordings, or several audio files picked at once, named with their note (C4, F#3, Db5...) or holding their pitch. Choose its <span class="ui">Kind</span> (held, looped; or rings out), which <span class="ui">Notes</span> and <span class="ui">Takes</span> to use, <span class="ui">Channels</span>, and the longest ringing note, then <span class="ui">Make it</span>. <span class="ui">Process again</span> remakes it with other choices. The built-in instruments come from VSCO 2 Community Edition, a free public-domain library with many more to add.</li>
     </ul>
-    <p><strong>Model Pack.</strong> Scan, Octo and Aggro are in the Model Pack. They always play in the app; saving, exporting or recording work that uses them, or using them in the plugin, needs the pack. Their names show <span class="ui">· Model Pack</span> in the model menu until you have it. To save without the pack, switch them off on the Models card.</p>
+    <p><strong>Model Pack.</strong> Scan, Octo, Aggro and PCM are in the Model Pack. They always play in the app; saving, exporting or recording work that uses them, or using them in the plugin, needs the pack. Their names show <span class="ui">· Model Pack</span> in the model menu until you have it. To save without the pack, switch them off on the Models card.</p>
     <h3>Mix and duck</h3>
     <p>The model's <span class="ui">Level</span>, <span class="ui">Pan</span>, <span class="ui">Echo send</span>, <span class="ui">Reverb send</span>, <span class="ui">Reverb B send</span>, <span class="ui">Tape bypass</span> and <span class="ui">Through tape</span> are on the <span class="ui">Mix</span> card. <span class="ui">Duck</span>: choose a drum pad as the <span class="ui">Key</span> and the synth dips each time it hits (<span class="ui">Amount</span>, <span class="ui">Release</span>), so a kick and a bass line don't pile up. Duck, note length, glide and pitch bend are for the whole synth.</p>
 
@@ -295,6 +298,9 @@
     <ul>
       <li><span class="ui">Key</span> sets the song's key and scale (Major, Minor, Dorian, Phrygian, Lydian, Mixolydian, Locrian, Harmonic minor, Melodic minor); it's saved with the project.</li>
       <li>Switch on <span class="ui">Chord keys</span> and each key plays its chord in that scale (choose the chord and inversion beside it). <span class="ui">Legato</span> slides between held notes.</li>
+      <li><span class="ui">Walk</span>: each new key is reached by a run, so a melody walks from note to note. Pick how: <span class="ui">Thirds</span>, <span class="ui">Scale</span>, <span class="ui">Chord</span>, <span class="ui">Chromatic</span>, <span class="ui">Grace</span> (a single note before), <span class="ui">3rd groups</span>, <span class="ui">Fourths</span>, <span class="ui">Fifths</span>, <span class="ui">Sixths</span> or <span class="ui">Arpeggio</span>, with its <span class="ui">Speed</span>. Options: <span class="ui">Groups</span> (up and back, a step higher each time), <span class="ui">Harmony</span>, <span class="ui">Cycle between two keys held</span>, <span class="ui">Also from the last note</span>, <span class="ui">Finish runs after letting go</span> and <span class="ui">Only while the Walk key is held</span>. Markers on the keys show where a run will land. It works from a MIDI keyboard too.</li>
+      <li><span class="ui">Ribbon</span> puts a strip over the keys. <span class="ui">Bend</span>: touch anywhere and slide, a key's width to a semitone, over a <span class="ui">Whole step</span>, <span class="ui">Fifth</span>, <span class="ui">Octave</span> or <span class="ui">Two octaves</span>. <span class="ui">Fingerboard</span>: where you touch is the note, and sliding glides across the keys. <span class="ui">Mod</span>: a source for LFOs and Functions like the wheel. Each can spring back when you let go.</li>
+      <li><span class="ui">Duophonic</span>: one-note models can play two keys as two notes.</li>
       <li>The keys play every model set to <span class="ui">Keys</span>, and the model you're editing. If none does, the keys offer to play the model you're editing.</li>
       <li><span class="ui">Hold</span> keeps notes sounding after you let go.</li>
       <li><span class="ui">Rec</span> records what you play into the edited model's clip; hold it to choose <span class="ui">Snap to 16ths</span> or <span class="ui">As played</span>.</li>
@@ -451,7 +457,7 @@
       <li>Share a project (.beastmodl), a synth sound or bank (.beastsound, .beastbank) from the preset menu, or a kit (.beastkit) from <span class="ui">Saved kits</span>. Open one from Files, Mail or AirDrop and it's added.</li>
     </ul>
     <h3>Unlock</h3>
-    <p>Everything in the app plays free. Waveform-plus › <span class="ui">Unlock BeastModL…</span> starts a free 72-hour trial or buys <span class="ui">Unlock</span> once, to save, export, record and use the plugin for good. The <span class="ui">Model Pack</span> (Scan, Octo, Aggro) is a separate purchase. <span class="ui">Restore Purchases</span> brings them back on another device.</p>
+    <p>Everything in the app plays free. Waveform-plus › <span class="ui">Unlock BeastModL…</span> starts a free 72-hour trial or buys <span class="ui">Unlock</span> once, to save, export, record and use the plugin for good. The <span class="ui">Model Pack</span> (Scan, Octo, Aggro, PCM) is a separate purchase. <span class="ui">Restore Purchases</span> brings them back on another device.</p>
 
     <h2 id="sync">17. Sync, MIDI and the plugin</h2>
     <p>Tap <span class="ui">Sync</span> at the bottom of the <span class="ui">Sequencer</span> card, on <span class="ui">Synth · sequencer</span>, or <span class="ui">MIDI</span> on the Models card or the keys.</p>
@@ -464,7 +470,7 @@
     <h3>The MIDI part</h3>
     <p>The <span class="ui">MIDI</span> chip plays other apps and gear. <span class="ui">Add track</span> adds up to 32 tracks; each plays its <span class="ui">Own steps</span>, a model's clip, <span class="ui">Cartesian A</span> or <span class="ui">Cartesian B</span>, or the <span class="ui">Keys</span>, to the device and channel you choose, with its own length, velocity and arpeggiator. Accents, slides and chords go out too.</p>
     <h3>The plugin</h3>
-    <p>BeastModL also loads as an instrument plugin (AUv3) in other music apps: four reel slots, the synth models from the keys, and 8 macros the host can automate. To put a reel in the plugin, open the reel editor and tap <span class="ui">Use in the plugin</span> (up to 60 seconds a reel). The plugin needs the trial or Unlock, and the Model Pack for Scan, Octo and Aggro.</p>
+    <p>BeastModL also loads as an instrument plugin (AUv3) in other music apps: four reel slots, the synth models from the keys, and 8 macros the host can automate. To put a reel in the plugin, open the reel editor and tap <span class="ui">Use in the plugin</span> (up to 60 seconds a reel). The plugin needs the trial or Unlock, and the Model Pack for Scan, Octo, Aggro and PCM.</p>
 
     <h2 id="recipes">18. Recipes</h2>
     <h3>Ambient drone from a drum loop</h3>
